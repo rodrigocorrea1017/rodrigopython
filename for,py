@@ -1,0 +1,19 @@
+# #explicacion y uso de for
+# # for i in range(5):
+# #     print(i+1)
+    
+    
+# # num=int(input("ingrese un nnumero"))
+# # for i in range(1, num+1):
+# #  print("repeticion", i)
+
+# # for i in range(num):
+# #    print("repeticion", i+1)
+
+# num=int(input("ingrese un numero"))
+# for i in range(1,11,+1):
+#     print(num,"x",i,"=",num*i)
+suma=0
+can=int(input("ingrese cantidad de notas a promediar"))
+for i in range(1,can+1):
+    n=int(input(f"ingrese la nota numero "[i]:))
